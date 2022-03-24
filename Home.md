@@ -1,1 +1,1 @@
-Welcome to the frogWars wiki!
+Welcome to the Frog Wars wiki!
